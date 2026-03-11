@@ -1,0 +1,122 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jumia Navbar</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  
+  <div class="top-bar">
+    <ul>
+      <li>Sell on Jumia</li>
+      <li>JUMIA</li>
+      <li>PAY</li>
+      <li>DELIVERY</li>
+    </ul>
+  </div>
+
+  
+  <nav class="main-nav">
+    
+    <div class="logo">
+      <a><img src="/Jumia-Logo-500x281.webp" alt="Jumia Logo"></a>
+    </div>
+
+
+    <div class="search-bar">
+      <input type="text" placeholder=" Search products, brands and categories">
+      <button type="submit">Search</button>
+      
+    </div>
+
+    <div class="nav-links">
+      <a><i class="fa fa-user"></i> Account</a>
+      <a><i class="fa fa-question-circle"></i> Help</a>
+      <a><i class="fa fa-shopping-cart"></i> Cart</a>
+    </div>
+  </nav>
+
+
+ 
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Phone Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1 class="title">Our Phones</h1>
+
+  <div class="container">
+    <div class="card">
+      <a href="product.html?name=Samsung%20Galaxy%20A35&price=15000&oldprice=20000&image=images/samsung.jpg">
+        <img src="/SAMSUNG Samsung Galaxy A35 5G 128GB Lilac - Mobile Phones.jpg" alt="Samsung Galaxy A35">
+        <h2>Samsung</h2>
+        <p class="price">Ksh 15000</p>
+        <p class="old-price">Ksh 20000</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="product.html?name=Itel%20A50&price=10500&oldprice=11500&image=images/itel.jpg">
+        <img src="/Itel A50_ Affordable Style & Performance.jpg" alt="Itel A50">
+        <h2>Itel</h2>
+        <p class="price">Ksh 10500</p>
+        <p class="old-price">Ksh 11500</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="product.html?name=Infinix%20Hot%2060&price=17000&oldprice=19000&image=images/infinix.jpg">
+        <img src="/Applicable to Infinix Hot 60 5G X6726 X6726B HOT 60I  X6728 HOT60 X6730  Applicable to High definition film cleanroom tempered glass screen protector.jpg" alt="Infinix Hot 60">
+        <h2>Infinix</h2>
+        <p class="price">Ksh 17000</p>
+        <p class="old-price">Ksh 19000</p>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="product.html?name=Tecno%20Spark%20Go%202&price=12000&oldprice=13000&image=images/tecno.jpg">
+        <img src="/Tecno Spark Go 2 Factory Unlocked Dual Sim 4gb Ram 6,67 Zoll Display -___.jpg" alt="Tecno Spark Go 2">
+        <h2>Tecno</h2>
+        <p class="price">Ksh 12000</p>
+        <p class="old-price">Ksh 13000</p>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Page</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="index.html">← Back to Home</a>
+  <h2 id="productName"></h2>
+  <img id="productImage" alt="Product Image" style="max-width:300px;">
+  <p id="productPrice"></p>
+  <p id="productOldPrice"></p>
+
+  <label>Enter Quantity:</label>
+  <input type="number" id="quantity" value="1" min="1">
+
+  <label>Select Your Location:</label>
+  <select id="location">
+    <option value="0">Nairobi (Free)</option>
+    <option value="500">Mombasa (+500)</option>
+    <option value="300">Kisumu (+300)</option>
+  </select>
+
+  <p>Total: <span id="totalPrice"></span></p>
+
+  <script src="main.js"></script>
+</body>
+</html>
